@@ -1,6 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 void main() {
+  // FlutterVersion availble starting Flutter 3.32.0
+  const flutterVer = FlutterVersion.version;
+  const dartVer = FlutterVersion.dartVersion;
+  debugPrint('flutter: $flutterVer\ndart: $dartVer');
+
   runApp(const MyApp());
 }
 
